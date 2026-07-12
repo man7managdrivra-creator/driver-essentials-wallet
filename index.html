@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Driver Essentials Wallet</title>
+    <meta
+      name="description"
+      content="A GitHub Pages ready demo app for a Kathmandu Valley driver rewards, top-up, partner redemption, admin, and merchant wallet system."
+    />
+    <meta name="theme-color" content="#e30613" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <main class="workspace">
+      <aside class="desktop-panel">
+        <div class="brand-lockup">
+          <span class="brand-dot"></span>
+          <div>
+            <strong>Driver Essentials</strong>
+            <small>Wallet for Kathmandu Valley</small>
+          </div>
+        </div>
+
+        <h1>Ride, earn, top up, redeem.</h1>
+        <p>
+          A minimal Yango Nepal-inspired demo for partner offices, fleet drivers,
+          aggregate drivers, and merchant redemption partners.
+        </p>
+
+        <div class="side-grid">
+          <div class="mini-metric">
+            <span>Total Wallet</span>
+            <strong id="desktopTotalBalance">Rs. 0</strong>
+          </div>
+          <div class="mini-metric">
+            <span>Reward Share</span>
+            <strong id="desktopRewardShare">0%</strong>
+          </div>
+          <div class="mini-metric">
+            <span>Partners</span>
+            <strong id="desktopPartners">0</strong>
+          </div>
+          <div class="mini-metric">
+            <span>Pending Settle</span>
+            <strong id="desktopSettlement">Rs. 0</strong>
+          </div>
+        </div>
+
+        <div class="explainer-card">
+          <h3>How it stays safe</h3>
+          <p>
+            Rewards are calculated from a configurable part of the partner fee.
+            Top-up balance is kept separate from reward balance for accounting.
+          </p>
+        </div>
+      </aside>
+
+      <section class="phone-shell" aria-label="Driver Essentials Wallet app">
+        <header class="status-bar">
+          <span id="currentTime">10:08</span>
+          <span>LTE ▰▰▰</span>
+        </header>
+
+        <section class="app-header">
+          <button class="icon-btn" id="quickRideBtn" title="Complete a demo ride">＋</button>
+          <div>
+            <p class="eyebrow">Kathmandu · Lalitpur · Bhaktapur</p>
+            <h2 id="viewTitle">Essentials Wallet</h2>
+          </div>
+          <button class="icon-btn" id="openResetBtn" title="Reset demo data">↻</button>
+        </section>
+
+        <div class="mode-switch" role="tablist" aria-label="App mode">
+          <button class="mode-btn active" data-mode="driver" type="button">Driver</button>
+          <button class="mode-btn" data-mode="admin" type="button">Admin</button>
+          <button class="mode-btn" data-mode="partner" type="button">Partner</button>
+        </div>
+
+        <section id="toast" class="toast" aria-live="polite"></section>
+        <section id="app" class="app-content"></section>
+
+        <nav class="bottom-nav" id="bottomNav" aria-label="Primary navigation"></nav>
+      </section>
+    </main>
+
+    <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close">×</button>
+        <div id="modalContent"></div>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
